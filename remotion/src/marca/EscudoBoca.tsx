@@ -1,0 +1,1 @@
+export { EscudoBoca } from "./Escudos";

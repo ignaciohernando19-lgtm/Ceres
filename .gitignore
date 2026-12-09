@@ -1,0 +1,15 @@
+node_modules/
+remotion/node_modules/
+remotion/out/
+remotion/dist/
+remotion/public/proxies/
+remotion/public/_anterior/
+exportados/
+crudos/
+_prueba/
+*.mp4
+*.mov
+.env
+.env.*
+.DS_Store
+Thumbs.db
