@@ -6,7 +6,7 @@ si salió de varias correcciones de ese período).
 ## Video
 | Regla | Fecha |
 | --- | --- |
-| Videos sin música ni sonido (ni efectos). La música, si va, se suma al publicar. | 23/10/2026, ampliada nov-dic 2026 |
+| Videos sin música y sin efectos de sonido: totalmente mudos. | 23/10/2026, ampliada nov-dic 2026 |
 | Texto sobre video solo la palabra, sin recuadro, con halo oscuro difuso detrás. | oct-nov 2026 |
 | Nada de cámara lenta exagerada. | nov 2026 |
 | El ritmo ágil se logra con más material acelerado, no acortando la pieza. | nov-dic 2026 |

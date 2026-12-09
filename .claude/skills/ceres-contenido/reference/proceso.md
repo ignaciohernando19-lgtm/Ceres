@@ -25,15 +25,19 @@ npx remotion render <IdCarrusel> out/<carpeta> --sequence --image-format=png
   `ceres_carrusel_<NN_tema>_NN.png`.
 
 ## Video
+- Crudos y proxies no están en el repo: se reciben aparte, del responsable de la cuenta.
+  Copiá los proxies a `remotion/public/proxies/` con el nombre que pide el código
+  (`grep -r "proxies/" remotion/src`), o generalos desde los crudos (abajo).
 - Crudos: nunca se pisan. Para editar se generan proxies 1080x1920 en
   `public/proxies/` (fuera del repo) con el ffmpeg del sistema, llamado
-  directo (no `npx remotion ffmpeg`, que es mínimo y en Windows corta en las comas).
+  directo:
+  `ffmpeg -i crudo.mp4 -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" -c:v libx264 -crf 18 -an public/proxies/<nombre>.mp4`
+   (no `npx remotion ffmpeg`, que es mínimo y en Windows corta en las comas).
 - Usá los originales en alta si existen; los de WhatsApp solo si no hay otros.
 - Si la fuente es de 60 fps, el proxy y la composición van a 60 fps.
 - Las velocidades (acelerado, rampas) se pueden "hornear" en el proxy con
   `setpts`; ejemplo en el comentario de `src/ReelLanzamiento.tsx`.
-- Todo mudo: sin `Audio`, sin `MusicaDeFondo`, sin `Efecto`. (`public/sfx/` y
-  `src/motion/sonidos.tsx` quedan por las piezas viejas.)
+- Todo mudo: sin música y sin efectos de sonido (composiciones con `musica: null`, sin `Audio`).
 
 ## Nombres y versiones
 - `ceres_<formato>_<tema>.ext` (formato: story, post, reel, flyer, carrusel...).

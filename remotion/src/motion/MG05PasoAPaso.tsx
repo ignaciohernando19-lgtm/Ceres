@@ -1,7 +1,6 @@
 import { AbsoluteFill, Img, staticFile, useVideoConfig } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "../brand";
 import { Ambiente, GuardaAnimada, MusicaDeFondo, RevelarTexto, useProgreso } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG05 · Paso a paso (16 s): cuatro fotos que caen como tarjetas de papel, una sobre otra
 
@@ -88,9 +87,6 @@ export const MG05PasoAPaso: React.FC<{ readonly musica: string | null }> = ({ mu
         <div style={{ fontFamily: TEXTO, fontWeight: 600, fontSize: 38, color: COLORS.marron }}>(223) 669-6933</div>
       </AbsoluteFill>
 
-      {inicios.map((f) => (
-        <Efecto key={f} sonido="pagina" en={f} volumen={0.6} />
-      ))}
       <MusicaDeFondo archivo={musica} />
     </AbsoluteFill>
   );

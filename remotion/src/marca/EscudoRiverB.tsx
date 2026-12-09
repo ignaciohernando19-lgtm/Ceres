@@ -1,1 +1,0 @@
-export { EscudoRiverB } from "./Escudos";

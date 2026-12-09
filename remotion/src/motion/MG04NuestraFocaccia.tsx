@@ -1,7 +1,6 @@
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "../brand";
 import { Ambiente, CALMA, GuardaAnimada, MusicaDeFondo, RevelarTexto, useProgreso } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG04 · Nuestra focaccia (15 s): foto con zoom lento + ingredientes que aparecen de a uno
 
@@ -112,10 +111,6 @@ export const MG04NuestraFocaccia: React.FC<{ readonly musica: string | null }> =
         </div>
       </AbsoluteFill>
 
-      <Efecto sonido="soplo" en={0.8 * fps} volumen={0.35} />
-      {llegadas.map((f) => (
-        <Efecto key={f} sonido="tic" en={f} volumen={0.6} />
-      ))}
       <MusicaDeFondo archivo={musica} />
     </AbsoluteFill>
   );

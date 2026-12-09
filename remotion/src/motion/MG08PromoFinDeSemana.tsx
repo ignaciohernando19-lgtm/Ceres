@@ -2,7 +2,6 @@ import type React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "../brand";
 import { Ambiente, CALMA, GuardaAnimada, LaurelCrece, RevelarTexto, SeparadorAnimado, useProgreso } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG08 · Promo de fin de semana (12 s) para stories y estados de WhatsApp.
 // La versión fija es el último frame (render.ps1 -Still -Frame 359). Días, fechas y precio por props.
@@ -220,10 +219,6 @@ export const MG08PromoFinDeSemana: React.FC<{
         </Entra>
       </div>
 
-      <Efecto sonido="soplo" en={productos} volumen={0.3} />
-      {fotoUnica ? null : <Efecto sonido="soplo" en={productos + 24} volumen={0.3} />}
-      <Efecto sonido="campana" en={enPrecio} volumen={0.5} />
-      <Efecto sonido="tic" en={pie + 30} volumen={0.5} />
     </AbsoluteFill>
   );
 };

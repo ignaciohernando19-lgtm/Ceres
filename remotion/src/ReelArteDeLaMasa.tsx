@@ -2,7 +2,6 @@ import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "./brand";
 import { CALMA } from "./motion/primitivas";
-import { Efecto } from "./motion/sonidos";
 
 // Reel 03 "El arte de estirar la masa" (v2): crudos del 31/10. Arranca directo en el estiramiento;
 // la cámara lenta va solo en los tramos nítidos (revisados frame a frame); cierre sobre pergamino.
@@ -98,7 +97,5 @@ export const ReelArteDeLaMasa: React.FC = () => (
     <Sequence from={CIERRE_DESDE}>
       <Cierre />
     </Sequence>
-    <Efecto sonido="soplo" en={inicios[1]} volumen={0.3} />
-    <Efecto sonido="campana" en={CIERRE_DESDE + 12} volumen={0.45} />
   </AbsoluteFill>
 );

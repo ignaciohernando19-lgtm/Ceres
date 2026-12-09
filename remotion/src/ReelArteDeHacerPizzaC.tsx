@@ -2,7 +2,6 @@ import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { COLORS, TEXTO, TITULO } from "./brand";
 import { CALMA } from "./motion/primitivas";
-import { Efecto } from "./motion/sonidos";
 
 // Reel 03C "El arte de hacer pizza": sin cámara lenta. El ritmo lo dan los cortes secos (tomas de 1,2 a 1,6 s, todo a 0,9x)
 // en el momento de la acción, con el proceso en orden. Material: crudo 06 (cenital) + el golpe del crudo 01 (lateral).
@@ -76,8 +75,5 @@ export const ReelArteDeHacerPizzaC: React.FC = () => (
     <Sequence from={CIERRE_DESDE_03C}>
       <Cierre />
     </Sequence>
-    <Efecto sonido="tic" en={inicios[4] + 30} volumen={0.4} />
-    <Efecto sonido="tic" en={inicios[5] + 7} volumen={0.3} />
-    <Efecto sonido="campana" en={CIERRE_DESDE_03C + 12} volumen={0.45} />
   </AbsoluteFill>
 );

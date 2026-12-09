@@ -3,7 +3,7 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { COLORS, TEXTO, TITULO, BAJADA } from "../brand";
 
 // Story "La final de hoy" (21/11/2026): familia de FlyerPromoComboLluvia (foto a sangre, título Cinzel crema,
-// degradé marrón, logo crema arriba a la derecha, contacto al pie). Sin equipos, escudos ni horarios.
+// degradé marrón, logo crema arriba a la derecha, contacto al pie). Sin horarios.
 // Guiño futbolero: línea de mitad de cancha y círculo central muy leves detrás del título.
 const SOMBRA_TXT = "0 4px 30px rgba(30,24,22,0.8), 0 2px 6px rgba(30,24,22,0.6)";
 

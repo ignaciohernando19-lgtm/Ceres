@@ -2,7 +2,6 @@ import type React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "../brand";
 import { Ambiente, CALMA, GuardaAnimada, MusicaDeFondo, RevelarTexto, SeparadorAnimado, useProgreso } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG09 · Novedad: focaccias individuales (10 s), flyer animado para stories y estados de WhatsApp.
 // La foto es horizontal y de baja resolución: arco con encuadre cerrado y paneo lento, sin acercar de más.
@@ -111,12 +110,6 @@ export const MG09NovedadIndividuales: React.FC<{
         </Entra>
       </div>
 
-      <Efecto sonido="soplo" en={6} volumen={0.3} />
-      <Efecto sonido="pagina" en={titulo} volumen={0.5} />
-      {precios.map((_, i) => (
-        <Efecto key={i} sonido="tic" en={preciosDesde + i * 15} volumen={0.5} />
-      ))}
-      <Efecto sonido="campana" en={cierre + 20} volumen={0.45} />
       <MusicaDeFondo archivo={musica} />
     </AbsoluteFill>
   );

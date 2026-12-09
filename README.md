@@ -11,7 +11,7 @@ archivos de marca.
 | --- | --- |
 | `.claude/skills/ceres-contenido/` | La skill: `SKILL.md` + `reference/` (marca, voz, productos, formatos, proceso, reglas). Empezá por acá. |
 | `.claude/agents/` | Agentes de ejemplo (cuenta, video, diseño) para trabajar con Claude Code. |
-| `remotion/` | Proyecto Remotion: `src/` (composiciones), `public/` (fotos, logos, elementos, efectos). |
+| `remotion/` | Proyecto Remotion: `src/` (composiciones), `public/` (fotos, logos, elementos). |
 | `marca/` | Logo y sus versiones, tipografías (OFL), elementos gráficos en SVG y láminas de marca. |
 
 No están en el repo: videos crudos, proxies de video, exportados, `node_modules`
@@ -58,8 +58,10 @@ npx remotion still Story-Menu-Precios-v4 out/menu.png --props=props.json
 ## Videos
 
 Los reels (`Reel*`, `MG02`) leen videos de `remotion/public/proxies/`, que no
-se suben (pesan cientos de MB). Pedile los crudos al responsable de la cuenta y
-generá los proxies 1080x1920 con el nombre que espera el código, por ejemplo:
+se suben (pesan cientos de MB). Los crudos y los proxies se reciben aparte, del
+responsable de la cuenta. Copiá los proxies a `remotion/public/proxies/` o
+generalos desde los crudos, en 1080x1920 y con el nombre que espera el código
+(`grep -r "proxies/" remotion/src`):
 
 ```
 ffmpeg -i crudo.mp4 -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" -c:v libx264 -crf 18 -an public/proxies/<nombre>.mp4

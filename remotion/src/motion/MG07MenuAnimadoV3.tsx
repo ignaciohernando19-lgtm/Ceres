@@ -2,7 +2,6 @@ import type React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "../brand";
 import { Ambiente, CALMA, GuardaAnimada, MusicaDeFondo, RevelarTexto, useProgreso } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG07B · Carta animada v3 (17 s): Focaccia, Focaccias individuales y Prepizza.
 // Mismo diseño que la Still Story-Menu-Precios; cada bloque entra en orden y al final queda quieta para leer.
@@ -199,19 +198,6 @@ export const MG07MenuAnimadoV3: React.FC<{
         </Entra>
       </div>
 
-      <Efecto sonido="soplo" en={focaccia} volumen={0.3} />
-      {preciosFocaccia.map((_, i) => (
-        <Efecto key={`f${i}`} sonido="tic" en={focaccia + 48 + i * 12} volumen={0.5} />
-      ))}
-      <Efecto sonido="soplo" en={individuales} volumen={0.3} />
-      {preciosIndividuales.map((_, i) => (
-        <Efecto key={`i${i}`} sonido="tic" en={individuales + 48 + i * 12} volumen={0.5} />
-      ))}
-      <Efecto sonido="soplo" en={prepizza} volumen={0.3} />
-      {preciosPrepizza.map((_, i) => (
-        <Efecto key={`p${i}`} sonido="tic" en={prepizza + 48 + i * 12} volumen={0.5} />
-      ))}
-      <Efecto sonido="campana" en={pie + 42} volumen={0.45} />
       <MusicaDeFondo archivo={musica} />
     </AbsoluteFill>
   );

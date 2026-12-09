@@ -17,7 +17,7 @@
   placa); diseño en `Placa.tsx`. Tipos de placa: `portada`, `texto`, `foto`,
   `lista`, `precio`, `cierre`, `contraste` (arriba una queja entre comillas,
   abajo la foto), `impacto` y `comparacion` (texto grande sobre foto a sangre).
-- **Reels de producto**: tomas reales, mudos, texto sin recuadro con halo
+- **Reels de producto**: tomas reales, mudos (sin música ni efectos), texto sin recuadro con halo
   oscuro difuso (constante `HALO` en los reels; `Rotulo` variante `texto`).
   Fundidos suaves entre tomas (`components/FundidoSuave.tsx`). Cierre corto
   con el logo sobre Pergamino. Ver las reglas de edición en `reglas-de-nacho.md`.
@@ -53,7 +53,6 @@
 | `MG07-MenuAnimado`, `MG07B-MenuAnimado-v3` | Menús viejos: no reusar |
 | `MG08-PromoFinDeSemana` / `MG08B-...-FotoUnica` | Promo de fin de semana (12 s; la fija es el frame 359). Pasar siempre `dias`, `fechas` y `precio` por props: las defaults tienen fechas viejas. |
 | `MG09-NovedadIndividuales` | Novedad focaccias individuales |
-| `MG10-Superclasico` | Promo de partido (histórica; no repetir nombres de torneos) |
 
 ### Stills
 | Id | Medida | Qué es |
@@ -64,7 +63,6 @@
 | `Flyer-Individuales-Feed/Story` | feed / story | Focaccias individuales |
 | `Flyer-PromoCombo-*`, `-PromoComboB-*`, `-PromoComboLluvia-*` | feed / story | Promo combo (prop `precio`) |
 | `Flyer-PromoBienvenida-Story`, `Flyer-FinalHoy-Story` | story | Promos puntuales |
-| `Flyer-Superclasico-*`, `Escudo-*` | — | Históricos con escudos: **no usar** |
 | `Lamina-01-Paleta`, `-02-Tipografias`, `-03-Elementos` | 1920x1080 | Láminas de marca |
 | `Banner-Web-1220x120`, `Banner-Web-300x150` | — | Banners web |
 | `Carrusel-01-PorQueCeres` ... `Carrusel-10-NoTeSolucionaLaVida` | 1080x1350 | Los 10 carruseles del feed (se renderizan con `--sequence`) |

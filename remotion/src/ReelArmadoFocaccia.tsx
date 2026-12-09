@@ -3,7 +3,7 @@ import { AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, staticFile, u
 import { BAJADA, COLORS, TEXTO, TITULO } from "./brand";
 import { CALMA } from "./motion/primitivas";
 
-// Reel 04 "Armado de una focaccia": velocidad real, fundidos breves, totalmente mudo (sin Audio ni Efecto).
+// Reel 04 "Armado de una focaccia": velocidad real, fundidos breves, totalmente mudo (sin audio).
 const V01 = "proxies/11-05_01_armado-hundir-dedos-bandejas_41s.mp4";
 const V02 = "proxies/11-05_02_armado-aceite-tomate-cebolla_242s.mp4";
 const FPS = 30;

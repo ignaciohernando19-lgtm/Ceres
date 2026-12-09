@@ -32,6 +32,6 @@ confirmar si se repiten):
 
 ## Fotos (`remotion/public/fotos/`)
 Solo fotos propias. Focanesa: `focanesa-playa.jpg` y `focanesa-playa-b.jpg`.
-Focaccia entera: `foc-superclasico-entera.jpg`. Proceso de prepizza:
+Proceso de prepizza:
 `paso1-bollos.jpg` a `paso4-horno.jpg`, `pre-*.jpg`. Para fotos nuevas,
 reducilas a menos de 3000 px de lado antes de sumarlas.

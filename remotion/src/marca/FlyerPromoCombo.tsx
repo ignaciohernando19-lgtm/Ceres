@@ -3,7 +3,7 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { COLORS, TEXTO, TITULO, BAJADA } from "../brand";
 
 // Promo fija de carta (04/11/2026): 2 prepizzas + 1 focaccia grande con panceta. Sin fecha.
-// Copia de FlyerSuperclasico (sin escudos), sin referencias a fútbol. Feed 1080x1350 y story 1080x1920.
+// Flyer de promo combo. Feed 1080x1350 y story 1080x1920.
 const LADRILLO = "#A9502D";
 
 export const FlyerPromoCombo: React.FC<{ readonly formato: "feed" | "story"; readonly precio?: string }> = ({ formato, precio = "$15.000" }) => {

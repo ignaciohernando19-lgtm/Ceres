@@ -4,14 +4,12 @@ import { StoryMenu } from "./marca/StoryMenu";
 import { StoryMenuV3 } from "./marca/StoryMenuV3";
 import { StoryMenuV4 } from "./marca/StoryMenuV4";
 import { FlyerIndividuales } from "./marca/FlyerIndividuales";
-import { FlyerSuperclasico } from "./marca/FlyerSuperclasico";
 import { FlyerPromoCombo } from "./marca/FlyerPromoCombo";
 import { FlyerPromoComboB } from "./marca/FlyerPromoComboB";
 import { FlyerPromoComboLluvia } from "./marca/FlyerPromoComboLluvia";
 import { FlyerPromoBienvenida } from "./marca/FlyerPromoBienvenida";
 import { FlyerFinalHoy } from "./marca/FlyerFinalHoy";
 import { FlyerFocanesaPlaya } from "./marca/FlyerFocanesaPlaya";
-import { EscudoSolo } from "./marca/Escudos";
 import { BannerTira, BannerChico } from "./marca/BannerWeb";
 import { CARRUSELES } from "./carruseles/datos";
 import { Carrusel } from "./carruseles/Placa";
@@ -26,7 +24,6 @@ import { MG08PromoFinDeSemana } from "./motion/MG08PromoFinDeSemana";
 import { MG07MenuAnimadoV3 } from "./motion/MG07MenuAnimadoV3";
 import { MG07MenuAnimadoV4 } from "./motion/MG07MenuAnimadoV4";
 import { MG09NovedadIndividuales } from "./motion/MG09NovedadIndividuales";
-import { MG10Superclasico } from "./motion/MG10Superclasico";
 import { ReelFocaccia } from "./ReelFocaccia";
 import { ReelProceso } from "./ReelProceso";
 import { ReelArteDeLaMasa, DURACION_REEL03 } from "./ReelArteDeLaMasa";
@@ -216,15 +213,6 @@ export const RemotionRoot: React.FC = () => {
           }}
         />
         <Composition
-          id="MG10-Superclasico"
-          component={MG10Superclasico}
-          durationInFrames={360}
-          fps={30}
-          width={1080}
-          height={1920}
-          defaultProps={{ musica: null, precio: "$13.000" }}
-        />
-        <Composition
           id="MG09-NovedadIndividuales"
           component={MG09NovedadIndividuales}
           durationInFrames={300}
@@ -357,13 +345,6 @@ export const RemotionRoot: React.FC = () => {
         />
         <Still id="Flyer-Individuales-Feed" component={FlyerIndividuales} width={1080} height={1350} defaultProps={{ formato: "feed" as const }} />
         <Still id="Flyer-Individuales-Story" component={FlyerIndividuales} width={1080} height={1920} defaultProps={{ formato: "story" as const }} />
-        <Still id="Flyer-Superclasico-Feed" component={FlyerSuperclasico} width={1080} height={1350} defaultProps={{ formato: "feed" as const }} />
-        <Still id="Flyer-Superclasico-Story" component={FlyerSuperclasico} width={1080} height={1920} defaultProps={{ formato: "story" as const }} />
-        <Still id="Escudo-Boca" component={EscudoSolo} width={1000} height={1200} defaultProps={{ club: "boca" as const }} />
-        <Still id="Escudo-River" component={EscudoSolo} width={1000} height={1200} defaultProps={{ club: "river" as const }} />
-        <Still id="Escudo-River-B" component={EscudoSolo} width={1000} height={1200} defaultProps={{ club: "riverB" as const }} />
-        <Still id="Flyer-Superclasico-Feed-RiverB" component={FlyerSuperclasico} width={1080} height={1350} defaultProps={{ formato: "feed" as const, river: "B" as const }} />
-        <Still id="Flyer-Superclasico-Story-RiverB" component={FlyerSuperclasico} width={1080} height={1920} defaultProps={{ formato: "story" as const, river: "B" as const }} />
         <Still id="Flyer-PromoCombo-Feed" component={FlyerPromoCombo} width={1080} height={1350} defaultProps={{ formato: "feed" as const, precio: "$15.000" }} />
         <Still id="Flyer-PromoCombo-Story" component={FlyerPromoCombo} width={1080} height={1920} defaultProps={{ formato: "story" as const, precio: "$15.000" }} />
         <Still id="Flyer-PromoComboB-Feed" component={FlyerPromoComboB} width={1080} height={1350} defaultProps={{ formato: "feed" as const, precio: "$15.000" }} />

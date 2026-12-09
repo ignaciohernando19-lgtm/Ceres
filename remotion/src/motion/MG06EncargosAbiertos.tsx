@@ -9,7 +9,6 @@ import {
   SeparadorAnimado,
   useProgreso,
 } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG06 · Encargos abiertos (13 s): plantilla semanal sobre terracota. Los días se cambian por props.
 
@@ -80,10 +79,6 @@ export const MG06EncargosAbiertos: React.FC<{
         </div>
       </AbsoluteFill>
 
-      {llegadas.map((f) => (
-        <Efecto key={f} sonido="tic" en={f} volumen={0.6} />
-      ))}
-      <Efecto sonido="campana" en={8.6 * fps} volumen={0.5} />
       <MusicaDeFondo archivo={musica} />
     </AbsoluteFill>
   );

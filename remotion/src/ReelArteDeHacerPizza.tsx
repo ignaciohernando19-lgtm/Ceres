@@ -2,7 +2,6 @@ import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { COLORS, TEXTO, TITULO } from "./brand";
 import { CALMA } from "./motion/primitivas";
-import { Efecto } from "./motion/sonidos";
 
 // Reel 03B "El arte de hacer pizza": un solo crudo (31/10, VID_20261031_162337, cenital).
 // Idea distinta al Reel 03: arranca en un detalle y abre (zoom continuo 1,8 → 1,05 en toda la pieza),
@@ -75,10 +74,6 @@ export const ReelArteDeHacerPizza: React.FC = () => {
       <Sequence from={CIERRE_DESDE_03B}>
         <Cierre />
       </Sequence>
-      <Efecto sonido="soplo" en={inicios[1]} volumen={0.3} />
-      <Efecto sonido="tic" en={inicios[2] + 40} volumen={0.4} />
-      <Efecto sonido="soplo" en={inicios[4]} volumen={0.25} />
-      <Efecto sonido="campana" en={CIERRE_DESDE_03B + 12} volumen={0.45} />
     </AbsoluteFill>
   );
 };

@@ -2,7 +2,6 @@ import type React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BAJADA, COLORS, TEXTO, TITULO } from "../brand";
 import { Ambiente, CALMA, GuardaAnimada, MusicaDeFondo, RevelarTexto, useProgreso } from "./primitivas";
-import { Efecto } from "./sonidos";
 
 // MG07 · Carta animada (15 s) para stories y estados de WhatsApp.
 // Mismo diseño que la Still Story-Menu-Precios; cada bloque entra en orden y al final queda quieta para leer.
@@ -189,15 +188,6 @@ export const MG07MenuAnimado: React.FC<{
         </Entra>
       </div>
 
-      <Efecto sonido="soplo" en={focaccia} volumen={0.3} />
-      {preciosFocaccia.map((_, i) => (
-        <Efecto key={`f${i}`} sonido="tic" en={focaccia + 48 + i * 12} volumen={0.5} />
-      ))}
-      <Efecto sonido="soplo" en={prepizza} volumen={0.3} />
-      {preciosPrepizza.map((_, i) => (
-        <Efecto key={`p${i}`} sonido="tic" en={prepizza + 48 + i * 12} volumen={0.5} />
-      ))}
-      <Efecto sonido="campana" en={pie + 42} volumen={0.45} />
       <MusicaDeFondo archivo={musica} />
     </AbsoluteFill>
   );
