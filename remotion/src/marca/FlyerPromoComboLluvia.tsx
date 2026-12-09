@@ -1,34 +1,18 @@
 import type React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
-import { COLORS, TEXTO, TITULO, BAJADA } from "../brand";
+import { COLORS, TEXTO, TITULO } from "../brand";
 
 // Promo combo "día de lluvia" (14/11/2026): variante de FlyerPromoComboB con el mismo ticket y precio.
 // Cambia la foto (living con luz nublada de ventana y estufa, 2026-10-19_Living/ceres_focaccia_living-ventana_04),
-// el llamador y un velo frío con lluvia muy leve en la parte de arriba.
+// el llamador y un velo frío en la parte de arriba.
 const LADRILLO = "#A9502D";
 const SOMBRA_TXT = "0 4px 30px rgba(30,24,22,0.8), 0 2px 6px rgba(30,24,22,0.6)";
 
-// Trazos de lluvia deterministas (sin random): finos, diagonales, solo en el tercio superior
-const gotas = (w: number, h: number) => {
-  const out: { x: number; y: number; l: number; o: number }[] = [];
-  for (let i = 0; i < 70; i++) {
-    const a = Math.sin(i * 12.9898) * 43758.5453;
-    const b = Math.sin(i * 78.233) * 12345.678;
-    const fx = a - Math.floor(a);
-    const fy = b - Math.floor(b);
-    out.push({ x: fx * (w + 200) - 100, y: fy * h, l: 40 + ((i * 37) % 50), o: 0.1 + ((i * 13) % 10) / 70 });
-  }
-  return out;
-};
-
 export const FlyerPromoComboLluvia: React.FC<{ readonly formato: "feed" | "story"; readonly precio?: string }> = ({ formato, precio = "$15.000" }) => {
   const s = formato === "story";
-  const W = 1080;
-  const H = s ? 1920 : 1350;
   const top = s ? 270 : 70;
   const bottom = s ? 260 : 60;
   const lado = 90;
-  const zonaLluvia = H * (s ? 0.45 : 0.5);
   return (
     <AbsoluteFill style={{ backgroundColor: COLORS.carbon }}>
       <Img src={staticFile(s ? "fotos/foc-lluvia-galeria.jpg" : "fotos/foc-lluvia-living-2.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: s ? "45% 60%" : "50% 62%", filter: "saturate(1.04) contrast(1.02)" }} />
